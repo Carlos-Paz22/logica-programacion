@@ -1,0 +1,2 @@
+Manzana, 3, 3
+Huevo, 1, 1
